@@ -21,7 +21,7 @@ function show_single_blog(data){
 }
 const params=new URLSearchParams(window.location.search)
 const id=params.get("id")
-getsingleblog(`http://localhost:8000/api/v1/getoneblog/${id}`)
+getsingleblog(`https://arjun-blog-rj32.onrender.com/api/v1/getoneblog/${id}`)
 function addtofavourite(p) {
     favourites.push(p)
     localStorage.setItem("favourites",JSON.stringify(favourites))
@@ -29,7 +29,7 @@ function addtofavourite(p) {
 
 
 
-fetch('http://localhost:8000/api/v1/getblogs')
+fetch('https://arjun-blog-rj32.onrender.com/api/v1/getblogs')
         .then(response => response.json())
         .then(data => moreblogs(data.blogs));
 

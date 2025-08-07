@@ -1,6 +1,6 @@
 let favourites=JSON.parse(localStorage.getItem("favourites")) || []
 function get_data() {
-    fetch('http://localhost:8000/api/v1/getblogs')
+    fetch('https://arjun-blog-rj32.onrender.com/api/v1/getblogs')
         .then(response => response.json())
         .then(data => show_blog(data));
 }

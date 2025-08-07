@@ -5,7 +5,7 @@ let button=document.getElementById("button")
 button.addEventListener('click',function(){
     let title=document.getElementById("titlebox").value
     let content=document.getElementById("textbox").value
-    fetch("http://localhost:8000/api/v1/createblog", {
+    fetch("https://arjun-blog-rj32.onrender.com/api/v1/createblog", {
         method: "post",
         headers: {
             'Accept': 'application/json',
