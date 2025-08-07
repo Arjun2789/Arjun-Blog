@@ -1,0 +1,15 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+.all_blogs{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    text-align: center;
+}
+.blog_title{
+    font-size: x-large;
+}
+.indiv_blog{
+    margin: 10px;
+}

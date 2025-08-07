@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="scripts/blog.js"></script>
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/blog.css">
+    <script src="https://kit.fontawesome.com/adce0cdc65.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header></header>
+    <div id="single_blog" class="single_blog">
+        <!-- Blog -->
+    </div>
+    <div id="more">
+    <div id="moreblogs" class="moreblogs"></div>
+    </div>
+    <script type="module">
+        import header from "./modules/header.js"
+        let navbar=document.querySelector("header")
+        navbar.innerHTML=header
+    </script>
+</body>
+</html>
